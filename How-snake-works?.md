@@ -117,4 +117,4 @@
 
 ## พื้นที่จำลองการทำงาน
 
-+ [scene](https://imgur.com/zQZobPB)
++ [image](https://imgur.com/zQZobPB)
