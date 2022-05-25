@@ -113,3 +113,8 @@
 
 ```
 
+
+
+## พื้นที่จำลองการทำงาน
+
++ [scene](https://imgur.com/zQZobPB)
