@@ -42,7 +42,7 @@
         table.insert(horizontalMovementTable,0)
     end
 ```
-* กำหนดตัวแปลที่ใช้เกี่ยวกับการคำนวณ adaptive
+* กำหนดตัวแปรที่ใช้เกี่ยวกับการคำนวณ adaptive cpg
 ```
     s = 0
     c = {0,0,0}
