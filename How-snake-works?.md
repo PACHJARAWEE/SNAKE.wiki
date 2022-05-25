@@ -87,7 +87,7 @@
     o[2] = 1/(1+math.exp(-c[2]))
     o[3] = 1/(1+math.exp(-c[3]))
 ```
-* กำหนดตำแหน่ง joint หน้าสุดของงู
+* กำหนดตำแหน่ง joint หน้าสุดของโมเดลงู
 ```
     s = s+sim.getSimulationTimeStep()
     vPos=maxHAngle*(math.pi/180)*math.sin(s*2.5)*o[1]
