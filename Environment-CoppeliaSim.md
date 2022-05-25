@@ -1,7 +1,21 @@
 
 
 ## พื้นที่จำลองการทำงาน
- [ ] curve_line1
+
+ * [X] curve_line 1
 ![Imgur](https://i.imgur.com/zQZobPB.png)
- [ ] curve_line2
+
+ * [X] curve_line 2
 ![Imgur](https://i.imgur.com/upH3eaC.png)
+
+ * [X] metalic_craggy
+![Imgur](https://i.imgur.com/3DJ9UOH.png)
+
+ * [X] normal_floor
+![Imgur](https://i.imgur.com/GkMCPaJ.png)
+
+ * [X] smail_line 1
+![Imgur](https://i.imgur.com/MB56VJ2.png)
+
+ * [X] smail_line 2
+![Imgur](https://i.imgur.com/8Obk7D4.png)
