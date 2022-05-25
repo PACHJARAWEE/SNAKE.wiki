@@ -1,6 +1,6 @@
 ## Welcome to the SNAKE wiki!
-*  [Snake Inspire Robot](https://github.com/PACHJARAWEE/SNAKE/wiki/Snake-Inspire-Robot)
-     + ใบเสนอราคา
+*  [CPG-locomotion control for Snake Robot](https://github.com/PACHJARAWEE/SNAKE/wiki/CPG-locomotion-control-for-Snake-Robot)
+     + Final consult miniproject
 *  [Environment CoppeliaSim](https://github.com/PACHJARAWEE/SNAKE/wiki/Environment-CoppeliaSim)
      + aboutACM-R5
      + พื้นที่จำลองการทำงาน
