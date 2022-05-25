@@ -66,7 +66,7 @@
 ```
 
 ### function sysCall_actuation()
-* กำหนดความเร็วในการเคลื่อนที่
+* เก็บค่าความเร็วในการเคลื่อนที่ของ vJoint ไว้ในตัวแปร angle
 ```
     angle = sim.getJointVelocity(modules[1].vJoint)
 ```
